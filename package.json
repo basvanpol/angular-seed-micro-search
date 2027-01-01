@@ -33,7 +33,7 @@
   "devDependencies": {
     "@angular-devkit/build-angular": "~0.1000.4",
     "@angular-devkit/schematics": "^10.0.4",
-    "@angular/cli": "~10.0.4",
+    "@angular/cli": "~22.3.2",
     "@angular/compiler-cli": "^10.0.6",
     "@angular/language-service": "^10.0.6",
     "@ngrx/schematics": "^9.2.0",
